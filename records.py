@@ -1,5 +1,5 @@
 def is_blank(entry: str) -> bool:
-    return entry == ""
+return entry.strip() == ""
 
 
 def clean_records(entries: list[str]) -> list[str]:
